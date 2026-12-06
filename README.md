@@ -2,6 +2,8 @@
 
 课程设计题目一。年份 2000—2024，数据来自世界银行世界发展指标。
 
+**课程验收入口：** [复现说明与 8 张核验截图](reproducibility/README.md) · [已运行的 Notebook](notebook/analysis.executed.ipynb)
+
 ## 运行
 
 在本目录打开终端：
