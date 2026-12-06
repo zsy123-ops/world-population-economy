@@ -1,0 +1,28 @@
+{
+  "source": "World Bank Open Data API v2",
+  "api_root": "https://api.worldbank.org/v2",
+  "language": "zh",
+  "date_range": "2000:2024",
+  "indicators": {
+    "SP.POP.TOTL": "population",
+    "NY.GDP.MKTP.CD": "gdp_current_usd",
+    "NY.GDP.PCAP.CD": "gdp_per_capita",
+    "SP.URB.TOTL.IN.ZS": "urban_population_pct",
+    "SP.DYN.LE00.IN": "life_expectancy",
+    "IT.NET.USER.ZS": "internet_users_pct"
+  },
+  "terms": "世界银行开放数据，引用时遵守其使用条款（通常为 CC BY 4.0）",
+  "python": "3.12.10",
+  "last_run_at": "2026-12-06T15:26:50+08:00",
+  "downloaded_this_run": [],
+  "skipped_existing": [
+    "country_metadata.csv",
+    "SP.POP.TOTL.csv",
+    "NY.GDP.MKTP.CD.csv",
+    "NY.GDP.PCAP.CD.csv",
+    "SP.URB.TOTL.IN.ZS.csv",
+    "SP.DYN.LE00.IN.csv",
+    "IT.NET.USER.ZS.csv"
+  ],
+  "first_download_at": "2026-12-06T15:23:42+08:00"
+}

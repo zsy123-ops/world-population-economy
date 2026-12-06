@@ -1,0 +1,55 @@
+{
+  "raw_rows_after_merge": 6525,
+  "rows_without_iso3_by_indicator": [
+    {
+      "indicator": "SP.POP.TOTL",
+      "rows_without_iso3": 125,
+      "duplicate_rows_removed": 0
+    },
+    {
+      "indicator": "NY.GDP.MKTP.CD",
+      "rows_without_iso3": 125,
+      "duplicate_rows_removed": 0
+    },
+    {
+      "indicator": "NY.GDP.PCAP.CD",
+      "rows_without_iso3": 125,
+      "duplicate_rows_removed": 0
+    },
+    {
+      "indicator": "SP.URB.TOTL.IN.ZS",
+      "rows_without_iso3": 125,
+      "duplicate_rows_removed": 0
+    },
+    {
+      "indicator": "SP.DYN.LE00.IN",
+      "rows_without_iso3": 125,
+      "duplicate_rows_removed": 0
+    },
+    {
+      "indicator": "IT.NET.USER.ZS",
+      "rows_without_iso3": 125,
+      "duplicate_rows_removed": 0
+    }
+  ],
+  "duplicate_country_year_removed": 0,
+  "aggregate_rows_removed": 1100,
+  "aggregate_entities_removed": 44,
+  "countries": 217,
+  "panel_rows": 5425,
+  "year_min": 2000,
+  "year_max": 2024,
+  "impossible_values_set_to_missing": 0,
+  "unmapped_continent_countries": 0,
+  "continents_present": [
+    "亚洲",
+    "北美洲",
+    "南美洲",
+    "大洋洲",
+    "欧洲",
+    "非洲"
+  ],
+  "format": "长表。一个国家一年一行。原始下载文件仍是世界银行的宽表（一年一列），保留在 data/raw，没有改写。",
+  "missing_policy": "不使用均值或中位数填补，也不用以后年份回填历史缺失。缺哪一年，这一格就空着。",
+  "aggregate_policy": "用世界银行国家元数据的 region_id 等于 NA 识别汇总项（世界、收入组、地区组），不靠国家名字手工剔除。"
+}
