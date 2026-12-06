@@ -9,6 +9,8 @@ import numpy as np
 import pandas as pd
 import plotly.express as px
 import seaborn as sns
+from pathlib import Path
+
 from matplotlib.colors import LogNorm
 from matplotlib.lines import Line2D
 
@@ -426,7 +428,11 @@ def make_all_figures(panel: pd.DataFrame, snapshot: pd.DataFrame, snapshot_info:
     ]
     public = []
     for record in records:
-        public.append({key: value for key, value in record.items() if key != "plotly"})
+        item = {key: value for key, value in record.items() if key != "plotly"}
+        for key in ("png", "html"):
+            if item.get(key):
+                item[key] = Path(item[key]).relative_to(FIGURES_DIR).as_posix()
+        public.append(item)
     (FIGURES_DIR / "index.json").write_text(json.dumps(public, ensure_ascii=False, indent=2), encoding="utf-8")
     lines = ["# 图注", "", SOURCE_NOTE, ""]
     for index, record in enumerate(public, start=1):

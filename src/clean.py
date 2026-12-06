@@ -264,7 +264,7 @@ def clean_and_merge() -> dict:
         "impossible_values_set_to_missing": int(len(anomalies)),
         "unmapped_continent_countries": int(len(unmapped)),
         "continents_present": sorted(set(country_info["continent"]) & set(CONTINENTS)),
-        "format": "长表。一个国家一年一行。原始下载文件仍是世界银行的宽表（一年一列），保留在 data/raw，没有改写。",
+        "format": "分析表按经济体和年份逐行组织；世界银行 API 原始指标文件本身也是逐年记录，保留在 data/raw，没有改写。",
         "missing_policy": "不使用均值或中位数填补，也不用以后年份回填历史缺失。缺哪一年，这一格就空着。",
         "aggregate_policy": "用世界银行国家元数据的 region_id 等于 NA 识别汇总项（世界、收入组、地区组），不靠国家名字手工剔除。",
     }

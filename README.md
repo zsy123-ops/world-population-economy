@@ -1,33 +1,30 @@
-# 世界人口与经济发展差异分析
+# 世界人口与经济发展差异分析｜第32组
 
-课程设计题目一。年份 2000—2024，数据来自世界银行世界发展指标。
+《数据分析与可视化实践》题目一。使用世界银行世界发展指标（WDI），研究 2000—2024 年的人口、经济总量、人均发展、城镇化、预期寿命及互联网普及差异。
 
-**课程验收入口：** [复现说明与 8 张核验截图](reproducibility/README.md) · [已运行的 Notebook](notebook/analysis.executed.ipynb)
+## 阅读与验收
 
-## 运行
+| 材料 | 入口 |
+| --- | --- |
+| 分析报告 | [PDF](report/分析报告.pdf) · [可编辑 Word](report/分析报告.docx) |
+| 答辩 PPT | [PDF](presentation/答辩PPT.pdf) · [可编辑 PowerPoint](presentation/答辩PPT.pptx) |
+| Notebook | [保留输出的版本](notebook/analysis.executed.ipynb) · [可重跑的原始版本](notebook/analysis.ipynb) |
+| 数据与图表 | [数据来源](data/数据来源说明.md) · [数据字典](data/数据字典.md) · [图注](figures/图注.md) |
+| 交互图 | [人均 GDP 地图](figures/05_gdp_per_capita_map.html) · [动态气泡图](figures/07_animated_bubble.html)。请下载 HTML 后在浏览器打开；地图底图可能需要联网。 |
+| 核验与分工 | [复现说明和 8 张核验截图](reproducibility/README.md) · [小组成员名单](小组成员名单.txt) |
 
-在本目录打开终端：
+## 如何复现
+
+在项目根目录运行以下命令：
 
 ```powershell
-pip install -r requirements.txt
-python -m unittest tests.test_indicators
+python -m pip install -r requirements.txt
+python -m unittest discover
 python -m src.pipeline
 ```
 
-然后打开 `notebook/analysis.ipynb`，从上到下运行。已经下载的原始文件不会被覆盖。
+然后用 Jupyter 打开 `notebook/analysis.ipynb`，选择 Python 3 内核，重启内核并全部运行。仅使用仓库已有的原始 CSV 就能重跑数据分析；成功运行不会覆盖这些 CSV，下载日志会更新。作图和导出的路径见 [复现说明](reproducibility/README.md)。
 
-## 目录
+## 提交前
 
-- `src/`：下载、清洗、指标、作图
-- `notebook/analysis.ipynb`：按课程要求排列的分析过程
-- `data/raw/`：原始数据
-- `data/processed/`：清洗后的数据和结论数字
-- `data/数据字典.md`：字段说明
-- `data/数据来源说明.md`：来源和口径
-- `figures/`：图表
-
-课程报告、答辩 PPT 和汇报视频不在本仓库里。
-
-## 分工
-
-张松岩负责把上面的命令和 Notebook 跑通，并核对 `data/raw`、`data/processed`、`figures` 是否生成。姓名和学号还空着的两位同学，以及完整分工，见 `小组成员名单.txt`。
+第32组成员：张松岩、李昀朗、范一辰。全组统一提交一份：请在提交给老师的副本里填齐真实学号、确认分工，放入 5–6 分钟、1080P 的汇报视频后再打包。公开仓库不存学号，本次未包含视频。
