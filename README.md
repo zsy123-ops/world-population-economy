@@ -11,7 +11,10 @@
 | Notebook | [保留输出的版本](notebook/analysis.executed.ipynb) · [可重跑的原始版本](notebook/analysis.ipynb) |
 | 数据与图表 | [数据来源](data/数据来源说明.md) · [数据字典](data/数据字典.md) · [图注](figures/图注.md) |
 | 交互图 | [人均 GDP 地图](figures/05_gdp_per_capita_map.html) · [动态气泡图](figures/07_animated_bubble.html)。请下载 HTML 后在浏览器打开；地图底图可能需要联网。 |
-| 核验与分工 | [复现说明和 8 张核验截图](reproducibility/README.md) · [小组成员名单](小组成员名单.txt) |
+| 核验与分工 | [复现说明和 8 张核验截图](reproducibility/README.md) · [小组成员名单](小组成员名单.txt) · [正式分工](分工.txt) |
+| 项目录屏 | [VS Code 逐步操作与照读台词](reproducibility/第32组-VS%20Code项目演示操作与台词.docx) |
+
+录制同学可点击 GitHub 的 **Code → Download ZIP**，解压后用 VS Code 打开直接包含 `src` 的目录。不需要开 PPT。试跑后查看 [缺失值表](data/processed/missing_report.csv)，再用浏览器打开 [动态气泡图 HTML](figures/07_animated_bubble.html)。HTML 请从解压目录本地打开。
 
 ## 如何复现
 
